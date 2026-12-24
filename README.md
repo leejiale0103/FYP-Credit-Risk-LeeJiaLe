@@ -3,6 +3,8 @@
 **Lee Jia Le (22055636)** · Bachelor of Information Systems (Honours) (Data Analytics), Sunway University  
 **Supervisor:** Associate Professor Dr Selina Low Yeh Ching · Capstone Project 2, final submission (24 December 2026)
 
+**Live website:** https://leejiale0103.github.io/FYP-Credit-Risk-LeeJiaLe/ (the Credit risk model explorer, served by GitHub Pages from `docs/`)
+
 This repository holds the system files for the final report: the source code, the dataset, every exported result, the interactive website and the system design. Seven models (Logistic Regression, Decision Tree, Random Forest, XGBoost, Explainable Boosting Machine, CatBoost and a soft-voting ensemble) are compared on the Statlog German Credit data for predictive performance, explainability and group fairness.
 
 ## Contents
@@ -16,6 +18,7 @@ This repository holds the system files for the final report: the source code, th
 | `results/extra_models/` | Outputs of the extra-models notebook (`Figure_D1_All_Models_AUC.png` is Figure B.1 of the report). |
 | `results/added_cells_outputs/` | Outputs of three cells added to the main notebook after its full run: paired ROC-AUC bootstrap (Section 7), worked examples (Section 8.1) and website data (Section 9.2). They were computed from the saved predictions and tuned settings of that run; refitting the final models from `tuned_parameters.json` reproduced the saved test predictions exactly. |
 | `website/index.html` | The interactive project website (Credit risk model explorer). A single self-contained file: download it and open it in any modern browser, no installation needed. |
+| `docs/index.html` | The same website file, published by GitHub Pages at the live link above. |
 | `system_design/System_Design.pdf` | System design and architecture overview. |
 | `requirements.txt` | Library versions recorded by the final run. |
 
