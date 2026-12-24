@@ -1,0 +1,69 @@
+Attribute,Level,n,Mean_contribution
+Checking account,Checking account: 0-200 DM,55,11.672848801031627
+Checking account,Checking account: < 0 DM,55,13.495652534601703
+Checking account,Checking account: >= 200 DM / salary assigned,12,12.64154233436058
+Checking account,Checking account: no checking account,78,-20.797624994860424
+Loan duration (months),Loan duration (months): 12-24,81,5.983655942784391
+Loan duration (months),Loan duration (months): <= 12,71,-10.438682352004896
+Loan duration (months),Loan duration (months): > 24,48,7.244385571629041
+Credit history,Credit history: all credits here paid back,8,1.2274706347413538
+Credit history,Credit history: critical account / credits elsewhere,53,-3.1525373884951224
+Credit history,Credit history: existing credits paid so far,114,1.8790298962902958
+Credit history,Credit history: no credits / all paid back,9,1.0405391160304134
+Credit history,Credit history: past payment delays,16,2.0596248870566853
+Loan purpose,Loan purpose: business,18,0.0
+Loan purpose,Loan purpose: education,10,0.0
+Loan purpose,Loan purpose: furniture / equipment,32,0.0
+Loan purpose,Loan purpose: new car,40,0.0
+Loan purpose,Loan purpose: radio / TV,65,0.0
+Loan purpose,Loan purpose: used car,19,0.0
+Credit amount (DM),"Credit amount (DM): 1,500-3,300",76,-2.5189796176067745
+Credit amount (DM),"Credit amount (DM): <= 1,500",54,-2.232260581114214
+Credit amount (DM),"Credit amount (DM): > 3,300",70,4.643510893894888
+Savings,Savings: 100-500 DM,13,-5.608700190916125
+Savings,Savings: 500-1000 DM,13,-5.130692690036238
+Savings,Savings: < 100 DM,128,4.20497181940704
+Savings,Savings: unknown / none,39,-5.790165657206253
+Employment length,Employment length: 1-4 years,68,0.0
+Employment length,Employment length: 4-7 years,35,0.0
+Employment length,Employment length: < 1 year,29,0.0
+Employment length,Employment length: >= 7 years,47,0.0
+Employment length,Employment length: unemployed,21,0.0
+Instalment rate (% of income),Instalment rate (% of income): 1,22,-1.5457762212742614
+Instalment rate (% of income),Instalment rate (% of income): 2,43,-2.1696149530825792
+Instalment rate (% of income),Instalment rate (% of income): 3,28,1.053096742042537
+Instalment rate (% of income),Instalment rate (% of income): 4,107,0.9677682368461785
+Personal status & sex,"Personal status & sex: female, divorced/separated/married",61,2.494169247909485
+Personal status & sex,"Personal status & sex: male, divorced/separated",9,3.081072110198309
+Personal status & sex,"Personal status & sex: male, married/widowed",12,3.914846278317127
+Personal status & sex,"Personal status & sex: male, single",118,-2.6630912899836643
+Other debtors / guarantors,Other debtors / guarantors: guarantor,15,0.0
+Other debtors / guarantors,Other debtors / guarantors: none,178,0.0
+Years at current address,Years at current address: 1,20,0.0
+Years at current address,Years at current address: 2,65,0.0
+Years at current address,Years at current address: 3,29,0.0
+Years at current address,Years at current address: 4,86,0.0
+Property,Property: car or other,65,0.0
+Property,Property: real estate,57,0.0
+Property,Property: savings agreement / life insurance,48,0.0
+Property,Property: unknown / none,30,0.0
+Age (years),Age (years): 29-38,48,0.0
+Age (years),Age (years): <= 29,79,0.0
+Age (years),Age (years): > 38,73,0.0
+Other instalment plans,Other instalment plans: bank,27,0.0
+Other instalment plans,Other instalment plans: none,165,0.0
+Other instalment plans,Other instalment plans: stores,8,0.0
+Housing,Housing: for free,22,0.0
+Housing,Housing: own,143,0.0
+Housing,Housing: rent,35,0.0
+Existing credits at this bank,Existing credits at this bank: 1,131,0.0
+Existing credits at this bank,Existing credits at this bank: 2,59,0.0
+Existing credits at this bank,Existing credits at this bank: 3,8,0.0
+Job,Job: management / self-employed,33,0.0
+Job,Job: skilled employee,119,0.0
+Job,"Job: unskilled, resident",42,0.0
+Number of dependants,Number of dependants: 1,173,0.0
+Number of dependants,Number of dependants: 2,27,0.0
+Telephone,Telephone: none,121,0.0
+Telephone,Telephone: yes,79,0.0
+Foreign worker,Foreign worker: yes,194,0.0

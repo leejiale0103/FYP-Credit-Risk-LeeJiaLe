@@ -1,0 +1,69 @@
+Attribute,Level,n,Mean_contribution
+Checking account,Checking account: 0-200 DM,55,4.489831983124304
+Checking account,Checking account: < 0 DM,55,12.526296263384287
+Checking account,Checking account: >= 200 DM / salary assigned,12,0.9608959246567945
+Checking account,Checking account: no checking account,78,-12.908051013311903
+Loan duration (months),Loan duration (months): 12-24,81,1.3355307884591245
+Loan duration (months),Loan duration (months): <= 12,71,-4.882176124655579
+Loan duration (months),Loan duration (months): > 24,48,5.322396598313359
+Credit history,Credit history: all credits here paid back,8,5.280761581832019
+Credit history,Credit history: critical account / credits elsewhere,53,-4.144409296734489
+Credit history,Credit history: existing credits paid so far,114,1.838419437291018
+Credit history,Credit history: no credits / all paid back,9,6.087813931504337
+Credit history,Credit history: past payment delays,16,1.1943821869850078
+Loan purpose,Loan purpose: business,18,-0.02494627158904527
+Loan purpose,Loan purpose: education,10,4.004766519605306
+Loan purpose,Loan purpose: furniture / equipment,32,0.27357901872001583
+Loan purpose,Loan purpose: new car,40,1.8375654293633858
+Loan purpose,Loan purpose: radio / TV,65,-2.3810725201235936
+Loan purpose,Loan purpose: used car,19,-3.344687620550817
+Credit amount (DM),"Credit amount (DM): 1,500-3,300",76,-1.960488545589061
+Credit amount (DM),"Credit amount (DM): <= 1,500",54,-0.2702271937153473
+Credit amount (DM),"Credit amount (DM): > 3,300",70,2.3160778272630145
+Savings,Savings: 100-500 DM,13,-0.7033948571703378
+Savings,Savings: 500-1000 DM,13,-3.2452885422896958
+Savings,Savings: < 100 DM,128,2.998461737741093
+Savings,Savings: unknown / none,39,-5.836307323108001
+Employment length,Employment length: 1-4 years,68,-0.17410270509821898
+Employment length,Employment length: 4-7 years,35,-2.20780633926465
+Employment length,Employment length: < 1 year,29,4.753661902043914
+Employment length,Employment length: >= 7 years,47,-0.8989926395771825
+Employment length,Employment length: unemployed,21,1.317904529858493
+Instalment rate (% of income),Instalment rate (% of income): 1,22,-2.2219830781527445
+Instalment rate (% of income),Instalment rate (% of income): 2,43,-1.420214906893473
+Instalment rate (% of income),Instalment rate (% of income): 3,28,-0.08129396045719721
+Instalment rate (% of income),Instalment rate (% of income): 4,107,1.2782945198664288
+Personal status & sex,"Personal status & sex: female, divorced/separated/married",61,2.129578388117076
+Personal status & sex,"Personal status & sex: male, divorced/separated",9,2.516212086945883
+Personal status & sex,"Personal status & sex: male, married/widowed",12,0.0007270132189581326
+Personal status & sex,"Personal status & sex: male, single",118,-1.6516178263136783
+Other debtors / guarantors,Other debtors / guarantors: guarantor,15,-3.1675493305753184
+Other debtors / guarantors,Other debtors / guarantors: none,178,-0.06397480325757977
+Years at current address,Years at current address: 1,20,-0.3320322940109735
+Years at current address,Years at current address: 2,65,0.198807835660443
+Years at current address,Years at current address: 3,29,-0.046109275151627944
+Years at current address,Years at current address: 4,86,-0.23005366461384952
+Property,Property: car or other,65,0.2632344551276347
+Property,Property: real estate,57,-3.2410239395490628
+Property,Property: savings agreement / life insurance,48,-0.17542936777089077
+Property,Property: unknown / none,30,3.9863749070518937
+Age (years),Age (years): 29-38,48,-0.586962910975654
+Age (years),Age (years): <= 29,79,1.4617738273942924
+Age (years),Age (years): > 38,73,-0.5607044468533419
+Other instalment plans,Other instalment plans: bank,27,7.639888613663063
+Other instalment plans,Other instalment plans: none,165,-1.2089223899871897
+Other instalment plans,Other instalment plans: stores,8,1.8702109308169395
+Housing,Housing: for free,22,2.281539061849841
+Housing,Housing: own,143,-0.8514320062948851
+Housing,Housing: rent,35,2.845645863911386
+Existing credits at this bank,Existing credits at this bank: 1,131,0.019057561461758847
+Existing credits at this bank,Existing credits at this bank: 2,59,0.08039341806452441
+Existing credits at this bank,Existing credits at this bank: 3,8,0.0509571191893963
+Job,Job: management / self-employed,33,1.1826605335157785
+Job,Job: skilled employee,119,-0.16878446379101517
+Job,"Job: unskilled, resident",42,0.6508006881285533
+Number of dependants,Number of dependants: 1,173,-0.1621110543362364
+Number of dependants,Number of dependants: 2,27,0.6692466268517016
+Telephone,Telephone: none,121,0.7494836677956709
+Telephone,Telephone: yes,79,-1.3580061639388712
+Foreign worker,Foreign worker: yes,194,0.08809306035409835

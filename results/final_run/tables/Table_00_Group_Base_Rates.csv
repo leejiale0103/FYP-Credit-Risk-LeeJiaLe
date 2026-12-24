@@ -1,0 +1,11 @@
+Attribute,Group,n,Share,Bad_credit_rate
+Age group,25 and over,851,0.851,0.2808460634547591
+Age group,Under 25,149,0.149,0.40939597315436244
+Sex,Female,310,0.31,0.35161290322580646
+Sex,Male,690,0.69,0.2768115942028985
+Foreign worker,No,37,0.037,0.10810810810810811
+Foreign worker,Yes,963,0.963,0.3073727933541018
+Personal status & sex,"female, divorced/separated/married",310,0.31,0.35161290322580646
+Personal status & sex,"male, divorced/separated",50,0.05,0.4
+Personal status & sex,"male, married/widowed",92,0.092,0.2717391304347826
+Personal status & sex,"male, single",548,0.548,0.2664233576642336

@@ -1,0 +1,125 @@
+{
+  "dataset": "Hofmann (1994), UCI Statlog German Credit",
+  "n_train": 800,
+  "n_test": 200,
+  "random_state": 42,
+  "target": "1 = bad credit (positive class)",
+  "comparison_cv": "5-fold x 3 repeats",
+  "tuning_cv": "5-fold x 2 repeats, Optuna TPE, ROC-AUC",
+  "imbalance_strategies_compared": [
+    "Original",
+    "SMOTENC",
+    "Class weights"
+  ],
+  "imbalance_strategy_used": "Class weights",
+  "best_params": {
+    "Original": {
+      "Logistic Regression": {
+        "C": 0.03787365396919283,
+        "penalty": "l2"
+      },
+      "Decision Tree": {
+        "max_depth": 8,
+        "min_samples_leaf": 15,
+        "ccp_alpha": 5.8818204655589464e-05
+      },
+      "Random Forest": {},
+      "XGBoost": {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.020912003269988266,
+        "subsample": 0.7173586142400409,
+        "colsample_bytree": 0.4506875626974821,
+        "min_child_weight": 1.2201987955456057,
+        "reg_lambda": 4.769352415199241,
+        "reg_alpha": 0.001619277254511747
+      },
+      "EBM": {},
+      "CatBoost": {
+        "iterations": 400,
+        "depth": 2,
+        "learning_rate": 0.07433718512459946,
+        "l2_leaf_reg": 20.379770424873094,
+        "random_strength": 2.0209799298792244
+      }
+    },
+    "SMOTENC": {
+      "Logistic Regression": {
+        "C": 0.020083118015494242,
+        "penalty": "l2"
+      },
+      "Decision Tree": {
+        "max_depth": 7,
+        "min_samples_leaf": 59,
+        "ccp_alpha": 0.00031283462131595795
+      },
+      "Random Forest": {},
+      "XGBoost": {
+        "n_estimators": 250,
+        "max_depth": 5,
+        "learning_rate": 0.017052554222208454,
+        "subsample": 0.5605463535699005,
+        "colsample_bytree": 0.7437726125925541,
+        "min_child_weight": 1.6184866006025656,
+        "reg_lambda": 1.360909179127087,
+        "reg_alpha": 0.004077543352629969
+      },
+      "EBM": {},
+      "CatBoost": {
+        "iterations": 500,
+        "depth": 3,
+        "learning_rate": 0.08173922955313423,
+        "l2_leaf_reg": 2.098115004509351,
+        "random_strength": 0.4140076759142571
+      }
+    },
+    "Class weights": {
+      "Logistic Regression": {
+        "C": 0.052793617679867275,
+        "penalty": "l2"
+      },
+      "Decision Tree": {
+        "max_depth": 8,
+        "min_samples_leaf": 55,
+        "ccp_alpha": 1.0026753498989633e-05
+      },
+      "Random Forest": {},
+      "XGBoost": {
+        "n_estimators": 650,
+        "max_depth": 5,
+        "learning_rate": 0.012532835771660622,
+        "subsample": 0.7818057755042107,
+        "colsample_bytree": 0.7721198693225129,
+        "min_child_weight": 1.3453593243142605,
+        "reg_lambda": 19.229557927833653,
+        "reg_alpha": 0.006126951345256029
+      },
+      "EBM": {},
+      "CatBoost": {}
+    }
+  },
+  "ensemble": "Ensemble (LR + RF + XGBoost + EBM)",
+  "lead_model_from_training_cv": "Ensemble (LR + RF + XGBoost + EBM)",
+  "cost_thresholds": {
+    "Logistic Regression": 0.3,
+    "Decision Tree": 0.3,
+    "Random Forest": 0.28,
+    "XGBoost": 0.29,
+    "EBM": 0.33,
+    "CatBoost": 0.21,
+    "Ensemble (LR + RF + XGBoost + EBM)": 0.27
+  },
+  "decision_rules": {
+    "main": "0.50",
+    "secondary": "lowest UCI cost (FN=5, FP=1) on out-of-fold training predictions"
+  },
+  "explanations": {
+    "shap": "PermutationExplainer, probability scale, 200 test applicants, 100 background",
+    "lime": "2000 samples per applicant"
+  },
+  "fairness_groups": {
+    "Age group": "<25 vs >=25",
+    "Sex": "derived from A9 (A92, A95 = female)",
+    "Foreign worker": "A20"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "LightGBM": {
+    "n_estimators": 600,
+    "learning_rate": 0.007555392583654292,
+    "num_leaves": 16,
+    "min_child_samples": 11,
+    "subsample": 0.7977993542535871,
+    "colsample_bytree": 0.4001555048799017,
+    "reg_lambda": 0.913886013754899
+  },
+  "HistGradientBoosting": {
+    "learning_rate": 0.08469154621694742,
+    "max_iter": 100,
+    "max_leaf_nodes": 6,
+    "min_samples_leaf": 8,
+    "l2_regularization": 7.52534899070756
+  },
+  "Extra Trees": {
+    "max_depth": null,
+    "min_samples_leaf": 4,
+    "max_features": 0.10113079915810758
+  },
+  "SVM (RBF)": {
+    "C": 3.007016232607129,
+    "gamma": 0.004027203922058054
+  },
+  "KNN": {
+    "n_neighbors": 93,
+    "weights": "distance",
+    "p": 1
+  },
+  "Naive Bayes": {
+    "bins": 8,
+    "alpha": 2.573966810817491
+  },
+  "Neural network (MLP)": {
+    "width": 64,
+    "layers": 1,
+    "alpha": 0.0028585493941961923,
+    "learning_rate_init": 0.0016738085788752138
+  },
+  "Spline logistic (GAM-style)": {
+    "C": 0.05342937261279776,
+    "n_knots": 4
+  },
+  "Balanced Random Forest": {
+    "max_depth": null,
+    "min_samples_leaf": 3,
+    "max_features": 0.40854066304816694
+  },
+  "EasyEnsemble": {
+    "n_estimators": 36
+  }
+}

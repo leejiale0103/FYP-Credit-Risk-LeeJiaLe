@@ -1,0 +1,7 @@
+Data,Strategy,ROC_AUC,Average_Precision,Accuracy,Balanced_Accuracy,Precision_bad,Recall_bad,F1_bad,UCI_Cost
+Test (200),Class weights,0.783,0.613,0.725,0.714,0.537,0.686,0.597,0.652
+Test (200),Original,0.779,0.634,0.756,0.676,0.655,0.475,0.54,0.874
+Test (200),SMOTENC,0.78,0.622,0.745,0.715,0.574,0.639,0.601,0.688
+Training CV (5x3),Class weights,0.78,0.599,0.724,0.708,0.541,0.67,0.591,0.672
+Training CV (5x3),Original,0.778,0.601,0.748,0.639,0.644,0.367,0.466,1.011
+Training CV (5x3),SMOTENC,0.769,0.594,0.739,0.696,0.565,0.587,0.574,0.756

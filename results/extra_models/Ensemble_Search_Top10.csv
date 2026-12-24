@@ -1,0 +1,11 @@
+Members,Training_OOF_AUC,Test_AUC
+LightGBM + Balanced Random Forest + EBM,0.8044642857142856,0.804047619047619
+LightGBM + Balanced Random Forest + XGBoost + EBM,0.8040773809523809,0.8025
+LightGBM + KNN + Balanced Random Forest + EBM,0.8040625,0.8041666666666666
+LightGBM + Balanced Random Forest + Random Forest + EBM,0.8040104166666666,0.8032142857142855
+LightGBM + Neural network (MLP) + Balanced Random Forest + XGBoost + EBM,0.8038467261904763,0.8053571428571428
+LightGBM + KNN + Balanced Random Forest + Random Forest + EBM,0.803764880952381,0.8041666666666667
+LightGBM + Neural network (MLP) + Balanced Random Forest + EBM,0.8036830357142857,0.8071428571428572
+LightGBM + Neural network (MLP) + Balanced Random Forest + Random Forest + EBM,0.803608630952381,0.8080952380952381
+LightGBM + Balanced Random Forest + Random Forest + XGBoost + EBM,0.8035639880952382,0.8014285714285714
+LightGBM + KNN + Balanced Random Forest + XGBoost + EBM,0.8035342261904762,0.801547619047619

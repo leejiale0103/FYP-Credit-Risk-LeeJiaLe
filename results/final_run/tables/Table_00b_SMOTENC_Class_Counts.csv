@@ -1,0 +1,3 @@
+,Training before SMOTENC,Training after SMOTENC,Test set (never resampled)
+Good credit (0),560,560,140
+Bad credit (1),240,560,60

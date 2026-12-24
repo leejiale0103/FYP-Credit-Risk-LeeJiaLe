@@ -1,0 +1,14 @@
+# Library versions recorded by the final run (results/final_run/environment.json), Python 3.13
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+catboost==1.2.10
+interpret==0.7.8
+shap==0.54.1
+fairlearn==0.15.0
+optuna==5.1.0
+lime
+pandas
+numpy
+scipy
+matplotlib
